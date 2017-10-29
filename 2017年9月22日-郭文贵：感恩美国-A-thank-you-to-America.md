@@ -35,3 +35,7 @@ Sara 译
 
 
 郭文贵是一名居住在纽约的中国商人。
+
+---
+
+<a id=comment />[:speech_balloon:评论](https://github.com/minzhuxianzheng/section_ttdcwh_forum/issues/18)
