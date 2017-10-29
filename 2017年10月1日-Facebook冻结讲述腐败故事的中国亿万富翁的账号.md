@@ -47,3 +47,7 @@ Sara 译
 Facebook表示，这两个账户在冻结期间都无法添加内容；Facebook公司没有具体说明冻结将持续多久。公司还表示，除非该账户的管理员向公司提出上诉，否则与郭先生有关的这个账户仍将关闭。
 
 周日，有郭先生的名字的用户资料仍然可见，但Facebook说的是“功能暂时禁用”。在Facebook上，仍然保留着有郭先生名字的验证页面。
+
+---
+
+[:speech_balloon:评论](https://github.com/minzhuxianzheng/section_ttdcwh_forum/issues/1)
