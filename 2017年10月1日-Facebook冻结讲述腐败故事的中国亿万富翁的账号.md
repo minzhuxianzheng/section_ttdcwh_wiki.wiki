@@ -50,4 +50,4 @@ Facebook表示，这两个账户在冻结期间都无法添加内容；Facebook�
 
 ---
 
-[:speech_balloon:评论](https://github.com/minzhuxianzheng/section_ttdcwh_forum/issues/1)
+<a id=comment />[:speech_balloon:评论](https://github.com/minzhuxianzheng/section_ttdcwh_forum/issues/1)
