@@ -98,3 +98,5 @@ YouTube的暂时关闭帐号与Facebook的举措相类似。 Facebook的发言�
 在最近的视频中，郭先生提供了海航集团下属海南航空公司的一些飞行记录，证明王先生和
 他的家人使用海航公司的大型波音喷气式专用公务机进行了超过160次飞行。飞行时间
 超过10,000飞行小时，这是郭先生认为王岐山不法行为的证据，而海航对此从未出面澄清。
+
+<a id=comment />[:speech_balloon:评论](https://github.com/minzhuxianzheng/section_ttdcwh_forum/issues/9)
