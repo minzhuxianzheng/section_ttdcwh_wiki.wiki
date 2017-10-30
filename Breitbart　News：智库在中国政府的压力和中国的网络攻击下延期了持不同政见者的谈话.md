@@ -1,5 +1,5 @@
 
-#####（ Breitbart News 是班农作为保守鹰派的文宣阵地，对美国的草根民众有很大的影响。）
+##### （ Breitbart News 是班农作为保守鹰派的文宣阵地，对美国的草根民众有很大的影响。）
 
 ##### Think Tank Postpones Dissident Talk After Chinese State Pressure – and China-Based Cyberattack
 
