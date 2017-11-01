@@ -80,4 +80,6 @@
 
 习近平的这种提高统一战线的重要性做法显示北京可能不会淡化其做法。
 
+---
+
 <a id=comment />[:speech_balloon:评论](https://github.com/minzhuxianzheng/section_ttdcwh_forum/issues/9)
